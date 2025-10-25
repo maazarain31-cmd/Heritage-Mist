@@ -1,0 +1,13 @@
+{
+    "name": "mt/backend",
+    "authors": [
+        {
+            "name": "Maaz Javed",
+            "email": "maaz@gmail.com"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.1",
+        "phpmailer/phpmailer": "^7.0"
+    }
+}
